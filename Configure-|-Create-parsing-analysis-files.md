@@ -1,2 +1,2 @@
-<h1>Create Parsing table file<h1/>
+### Create Parsing table file
 > This chapter explains how to create parsing table file. You have to read the manual for [Compiler basic configure](https://github.com/AJ-comp/Compiler/wiki/Configure-%7C-using-in-VS-Code) before read this.
