@@ -34,5 +34,6 @@ And build and it will create csv files in bin/Debug folder.
 
 ![image](https://user-images.githubusercontent.com/69152847/167757619-43104f43-c73e-40be-8999-4485ce8d2d6c.png)
 
+> щ symbol is used as end marker symbol because $ symbol is expected to use.
 
 Thank you for reading. if you have any problem inform me.
