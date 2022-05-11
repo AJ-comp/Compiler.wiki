@@ -7,4 +7,8 @@
 
 ***
 
-02 EBNF input system
+02 Configure
+<ul>
+<li><a href="https://github.com/AJ-comp/Compiler">Using in VS Code</a></li>
+<li><a href="https://github.com/AJ-comp/Compiler">Create parsing history</a></li>
+</ul>
