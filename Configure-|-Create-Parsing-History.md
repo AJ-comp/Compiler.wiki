@@ -18,3 +18,10 @@ To create parsing history we have to select option when parsing. if you execute 
 5. After build you can see csv files in [ProjectPath]/bin/Debug/ folder as below.
 
 ![image](https://user-images.githubusercontent.com/69152847/167752332-5f39c7c2-c47b-4bfe-97a3-d574dc43773e.png)
+
+6. Each csv file show parsing process for each file as below.
+
+![image](https://user-images.githubusercontent.com/69152847/167752864-37d32d84-40d6-45e0-9167-8d965874e4fc.png)
+
+
+Thank you for reading. if you have any problem inform me.
