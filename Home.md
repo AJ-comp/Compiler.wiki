@@ -1,6 +1,5 @@
 <h1>Welcome to the Compiler wiki!</h1>
-
-01 Introduce
+<h2>01 Introduce</h2>
 > This project is about Compiler including EBNF input system, LALR(1) or LGLR Parser, a few tool for parsing analysis, AJ language that system programming language.
 
 
