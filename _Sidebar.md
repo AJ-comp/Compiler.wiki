@@ -1,0 +1,1 @@
+Compiler Basic configure for using in VS Code.
