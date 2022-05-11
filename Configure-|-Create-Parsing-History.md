@@ -24,4 +24,15 @@ To create parsing history we have to select option when parsing. if you execute 
 ![image](https://user-images.githubusercontent.com/69152847/167752864-37d32d84-40d6-45e0-9167-8d965874e4fc.png)
 
 
+***
+
+If you use in VS Code, you have to configure tasks.json as below.
+
+![image](https://user-images.githubusercontent.com/69152847/167757189-3d0ff6db-0901-4a8f-8fe1-f6a6b289ef94.png)
+
+And build and it will create csv files in bin/Debug folder.
+
+![image](https://user-images.githubusercontent.com/69152847/167757619-43104f43-c73e-40be-8999-4485ce8d2d6c.png)
+
+
 Thank you for reading. if you have any problem inform me.
