@@ -1,0 +1,20 @@
+### Create Parsing History every files
+> This chapter explains how to create parsing history every files. The parsing history shows how parsing is proceed so it can to check where the parsing error is fired and why the parsing error is fired. You have to read the manual for [Compiler basic configure](https://github.com/AJ-comp/Compiler/wiki/Configure-%7C-using-in-VS-Code) before read this.
+
+To create parsing history we have to select option when parsing. if you execute a ajbuild console program directly you have to do as below.
+
+1. Create solution and project and add project to solution. I will assume that you created project and solution as below. 
+> if you don't know how to do this you have to read [this](https://github.com/AJ-comp/Compiler/wiki/Configure-%7C-using-in-VS-Code) first.
+
+![image](https://user-images.githubusercontent.com/69152847/167750714-4b119f40-0067-43ba-a560-4d404c8b1e36.png) <br/>
+![image](https://user-images.githubusercontent.com/69152847/167750832-1009433a-d897-48f1-86f3-3d4b83114d90.png)
+
+2. Create main.aj (file name is not matter) in the project folder
+3. Download the library source files and add it into project folder. the result project environment has to be as below.
+
+![image](https://user-images.githubusercontent.com/69152847/167751597-669267e8-8987-4ca8-b4c4-963540d8ec10.png)
+
+4. Good! Let's build through command "ajbuild build C:\ajtest --history".
+5. After build you can see csv files in [ProjectPath]/bin/Debug/ folder as below.
+
+![image](https://user-images.githubusercontent.com/69152847/167752332-5f39c7c2-c47b-4bfe-97a3-d574dc43773e.png)
